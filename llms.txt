@@ -2,14 +2,16 @@
 
 > Software de gestión de servicios de campo para pequeñas y medianas
 > empresas técnicas en República Dominicana, Centroamérica y el Caribe.
-> Su rasgo distintivo: los técnicos operan por WhatsApp, sin instalar
+> Su rasgo distintivo: Los técnicos operan por WhatsApp, sin instalar
 > ninguna aplicación móvil.
 
 Opertrack cubre el ciclo completo de una empresa de servicios técnicos:
 cotizar un trabajo con control de margen, convertirlo en orden cuando el
 cliente aprueba y firma desde su teléfono, gestionar contratos de
-mantenimiento que generan sus visitas solos, registrar la ejecución con
-evidencia fotográfica y firma, y cerrar la nómina con las horas reales.
+mantenimiento que generan sus visitas solos, despachar el material de cada
+orden desde el inventario, registrar la ejecución con evidencia fotográfica
+y firma, verificar lo ejecutado, facturar lo despachado y cobrar, y cerrar
+las horas reales para la nómina.
 
 Está pensado para empresas de aires acondicionados, electricidad, plantas
 eléctricas, ascensores, extintores, refrigeración y mantenimiento de
@@ -24,17 +26,21 @@ edificios, con equipos de 5 a 50 técnicos.
 
 ## Qué hace
 
-- **Cotizaciones**: materiales y mano de obra por separado, margen visible por partida mientras se cotiza, impuesto configurable por país, aprobación y firma del cliente desde el teléfono sin cuenta, y generación automática de la orden de trabajo.
-- **Contratos de mantenimiento**: un contrato con varias actividades, cada una con su periodicidad (30, 45, 60, 75, 90, 182 o 365 días) y su ubicación. Las órdenes se generan solas y la siguiente se cuenta desde la visita real, no desde la fecha teórica.
-- **Órdenes de servicio**: asignación, evidencia fotográfica, firma del cliente y reporte de servicio en PDF.
-- **Jornadas y nómina**: entrada, salida y pausas por WhatsApp; cálculo de horas normales y extras según la legislación local; cierre de nómina por quincena.
-- **Bot de WhatsApp**: los técnicos marcan, reportan y adjuntan fotos desde la conversación, sin aplicación móvil.
-- **Encuestas de satisfacción** enviadas automáticamente al cerrar un servicio.
-- **Roles y permisos** por módulo, y alertas configurables de SLA.
+- **Cotizaciones**: Materiales y mano de obra por separado, margen visible por partida mientras se cotiza, varias monedas con la tasa congelada, impuesto configurable por país, aprobación y firma del cliente desde el teléfono sin cuenta, y generación automática de la orden de trabajo.
+- **Contratos de mantenimiento**: Un contrato con varias actividades, cada una con su periodicidad (30, 45, 60, 75, 90, 182 o 365 días) y su ubicación. Las órdenes se generan solas y la siguiente se cuenta desde la visita real, no desde la fecha teórica.
+- **Órdenes de servicio**: Asignación, calendario de despacho por técnico, recorrido por etapas, evidencia fotográfica, firma del cliente y reporte de servicio en PDF con los materiales despachados.
+- **Inventario y despacho**: Almacenes, existencias que se calculan con cada movimiento, código de barras, número de serie por unidad y costo promedio. El almacén despacha el material de cada orden, también por partes, con comprobante firmado y devoluciones.
+- **Compras**: Ordenes de compra, recepción en el almacén, facturas de suplidor y directorio de proveedores.
+- **Finanzas**: Verificación del supervisor antes de facturar, cuentas por cobrar que facturan solo lo despachado, cuentas por pagar y caja con cuadre por moneda. Opertrack anota el comprobante fiscal que emite el sistema certificado de cada empresa; no lo emite.
+- **Jornadas y horas extras**: Entrada, salida y pausas por WhatsApp; cálculo de horas normales y extras con los porcentajes que configura cada empresa; cierre de horas por quincena con exportación a Excel para la nómina.
+- **Bot de WhatsApp**: Los técnicos marcan, reportan y adjuntan fotos desde la conversación, sin aplicación móvil.
+- **Encuestas de satisfacción**: Enviadas automáticamente al cerrar un servicio.
+- **Inicio configurable**: Con cuadros de todos los módulos, 
+- **roles y permisos**: Por módulo, y alertas configurables de SLA.
 
 ## Cómo se diferencia
 
-- No requiere que los técnicos instalen ninguna aplicación: todo ocurre en WhatsApp, que ya tienen y ya saben usar.
+- No requiere que los técnicos instalen ninguna aplicación, toda la gestion de cara el técnico es via WhatsApp, que ya tienen y ya saben usar.
 - Todas las funciones están disponibles en todos los planes; lo único que cambia entre planes es la cantidad de técnicos.
 - Diseñado para el mercado hispanohablante del Caribe y Centroamérica, con impuestos, monedas y reglas laborales locales.
 - Compite contra los grupos de WhatsApp y las hojas de cálculo, no contra plataformas empresariales de precio alto.
